@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清纯校花的被擒日常tx - 校园青春故事专栏 | 星遥文学</title>
+<meta name="description" content="星遥文学推出《清纯校花的被擒日常tx》校园青春故事专栏，围绕校园人物、成长日常与友情抉择展开阅读、章节解析与读者讨论。">
+<meta name="keywords" content="清纯校花的被擒日常tx,校园青春故事,校园日常,成长故事,星遥文学">
+<link rel="canonical" href="https://example.com/qingchun-xiaohua-de-qin-richang">
+<style>
+  :root{
+    --brand:#3d5a9e;
+    --brand-dark:#2a3f74;
+    --brand-light:#e8edf8;
+    --accent:#e0705a;
+    --accent-light:#fbece8;
+    --ink:#1f2430;
+    --ink-soft:#4b5266;
+    --line:#dde2ee;
+    --bg:#f6f8fc;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(45,63,116,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .wrap{width:min(1120px,92vw);margin:0 auto;}
+
+  /* header */
+  header.site-head{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em;}
+  .logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;}
+  nav.main-nav ul{display:flex;gap:1.2rem;list-style:none;flex-wrap:wrap;}
+  nav.main-nav a{color:var(--ink-soft);font-size:.94rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+  nav.main-nav a:hover,nav.main-nav a:focus{color:var(--brand);border-color:var(--brand);text-decoration:none;}
+  .nav-toggle{display:none;background:var(--brand-light);border:none;color:var(--brand-dark);font-size:1.35rem;border-radius:9px;padding:.35rem .65rem;cursor:pointer;line-height:1;}
+  .head-actions{display:flex;align-items:center;gap:.6rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.35rem;
+    border:none;cursor:pointer;font-family:inherit;
+    border-radius:999px;padding:.55rem 1.15rem;font-size:.9rem;
+    transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(61,90,158,.28);}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px);}
+  .btn-ghost{background:var(--brand-light);color:var(--brand-dark);}
+  .btn-ghost:hover{background:#d7e0f5;}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(circle at 88% 12%, rgba(224,112,90,.16), transparent 42%),
+      radial-gradient(circle at 8% 82%, rgba(61,90,158,.18), transparent 46%),
+      linear-gradient(180deg,#eef2fb 0%, #f6f8fc 100%);
+    padding:3.2rem 0 2.6rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;}
+  .badge{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:var(--white);border:1px solid var(--line);
+    color:var(--brand-dark);font-size:.8rem;padding:.28rem .8rem;border-radius:999px;
+    box-shadow:var(--shadow);margin-bottom:1rem;
+  }
+  .badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);}
+  h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;color:var(--brand-dark);letter-spacing:.01em;margin-bottom:1rem;}
+  .hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:38rem;margin-bottom:1.5rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:1.6rem;font-size:.86rem;color:var(--ink-soft);}
+  .hero-meta strong{display:block;font-size:1.3rem;color:var(--brand);}
+  .hero-visual{position:relative;}
+  .hero-visual img{border-radius:20px;box-shadow:0 18px 40px rgba(42,63,116,.18);aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-visual .tag-card{
+    position:absolute;bottom:-1rem;left:-1rem;background:var(--white);
+    border-radius:12px;padding:.7rem 1rem;box-shadow:var(--shadow);
+    font-size:.82rem;color:var(--ink-soft);border-left:4px solid var(--accent);
+  }
+
+  /* section common */
+  section{padding:3.2rem 0;}
+  .sec-head{margin-bottom:2rem;max-width:44rem;}
+  .sec-kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:600;margin-bottom:.5rem;text-transform:uppercase;}
+  h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-dark);line-height:1.4;margin-bottom:.7rem;}
+  h3{font-size:1.1rem;color:var(--brand-dark);margin-bottom:.45rem;}
+  .sec-desc{color:var(--ink-soft);font-size:.96rem;}
+
+  /* cards grid */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{
+    background:var(--white);border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);border:1px solid transparent;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 34px rgba(42,63,116,.15);border-color:#cfd9ef;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s;}
+  .card:hover img{transform:scale(1.04);}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .card-body p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+  .chips{display:flex;flex-wrap:wrap;gap:.4rem;}
+  .chip{font-size:.74rem;background:var(--brand-light);color:var(--brand-dark);padding:.2rem .6rem;border-radius:999px;}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-soft);margin-top:.3rem;}
+  .like-btn,.save-btn{
+    background:none;border:1px solid var(--line);color:var(--ink-soft);
+    border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;font-family:inherit;
+  }
+  .like-btn:hover,.save-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);}
+  .save-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+  .filter-bar input[type="search"]{
+    flex:1 1 240px;min-width:0;
+    border:1px solid var(--line);border-radius:999px;
+    padding:.6rem 1.1rem;font-size:.92rem;font-family:inherit;background:var(--white);color:var(--ink);
+  }
+  .filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(61,90,158,.15);}
+  .tab{
+    border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+    border-radius:999px;padding:.45rem 1rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:all .2s;
+  }
+  .tab:hover{border-color:var(--brand);color:var(--brand);}
+  .tab.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:var(--white);border-radius:var(--radius);border:1px dashed var(--line);}
+
+  /* soft band */
+  .band{background:linear-gradient(120deg,#eaf0fb 0%,#f3f0f9 100%);}
+  .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .feature{
+    background:var(--white);border-radius:var(--radius);padding:1.6rem;
+    box-shadow:var(--shadow);border-top:4px solid var(--brand);
+  }
+  .feature:nth-child(even){border-top-color:var(--accent);}
+  .feature p{color:var(--ink-soft);font-size:.93rem;}
+  .feature h3{margin-top:.1rem;}
+
+  /* timeline */
+  .timeline{position:relative;margin-left:.6rem;border-left:2px solid var(--line);padding-left:1.6rem;display:flex;flex-direction:column;gap:1.6rem;}
+  .tl-item{position:relative;}
+  .tl-item::before{
+    content:"";position:absolute;left:-2.24rem;top:.4rem;width:12px;height:12px;border-radius:50%;
+    background:var(--white);border:3px solid var(--brand);
+  }
+  .tl-item:nth-child(even)::before{border-color:var(--accent);}
+  .tl-item time{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.04em;}
+  .tl-item p{font-size:.92rem;color:var(--ink-soft);}
+
+  /* quote / stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem;}
+  .stat{background:var(--white);border-radius:var(--radius);padding:1.2rem;text-align:center;box-shadow:var(--shadow);}
+  .stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2;}
+  .stat span{font-size:.82rem;color:var(--ink-soft);}
+
+  /* faq */
+  .faq{display:flex;flex-direction:column;gap:.8rem;max-width:52rem;}
+  .faq-item{background:var(--white);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.96rem;font-weight:600;color:var(--brand-dark);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;line-height:1;}
+  .faq-item.open .arrow{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+  .faq-a p{padding-bottom:1rem;font-size:.9rem;color:var(--ink-soft);}
+  .faq-item.open .faq-a{max-height:320px;}
+
+  /* author + cta */
+  .author-card{
+    display:grid;grid-template-columns:auto 1fr auto;gap:1.4rem;align-items:center;
+    background:var(--white);border-radius:var(--radius);padding:1.4rem 1.6rem;box-shadow:var(--shadow);
+    border:1px solid var(--line);
+  }
+  .author-card img{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid var(--brand-light);}
+  .author-card p{font-size:.9rem;color:var(--ink-soft);}
+  .cta-band{
+    background:linear-gradient(135deg,var(--brand) 0%, #2a3f74 60%, #3a4a7a 100%);
+    color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+    box-shadow:0 18px 40px rgba(42,63,116,.25);
+  }
+  .cta-band h2{color:#fff;}
+  .cta-band p{color:#d7e0f5;max-width:38rem;margin:0 auto 1.4rem;font-size:.96rem;}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;}
+  .cta-band .btn-ghost{background:rgba(255,255,255,.16);color:#fff;}
+  .cta-band .btn-ghost:hover{background:rgba(255,255,255,.28);}
+  .cta-band .btn-primary{background:var(--accent);box-shadow:0 4px 16px rgba(224,112,90,.4);}
+  .cta-band .btn-primary:hover{background:#cd5f49;}
+
+  /* footer */
+  footer.site-foot{background:#1b2233;color:#a9b3c9;padding:3rem 0 1.6rem;margin-top:0;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+  footer.site-foot h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+  footer.site-foot ul{list-style:none;display:flex;flex-direction:column;gap:.5rem;}
+  footer.site-foot a{color:#a9b3c9;font-size:.88rem;}
+  footer.site-foot a:hover{color:#fff;}
+  footer.site-foot p{font-size:.88rem;}
+  .foot-bottom{border-top:1px solid #2c3548;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7e8aa3;}
+  .foot-links{display:flex;flex-wrap:wrap;gap:.4rem 1rem;}
+  .foot-links button{background:none;border:none;color:#a9b3c9;cursor:pointer;font-size:.8rem;font-family:inherit;padding:0;}
+  .foot-links button:hover{color:#fff;text-decoration:underline;}
+
+  /* toast & modal & back to top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:100;box-shadow:0 8px 26px rgba(0,0,0,.25);
+    max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,26,40,.55);display:none;
+    align-items:center;justify-content:center;z-index:120;padding:1.2rem;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:var(--white);border-radius:18px;padding:1.8rem;max-width:30rem;width:100%;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;max-height:88vh;overflow:auto;
+  }
+  .modal h3{margin-bottom:.7rem;}
+  .modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.6rem;}
+  .modal .close{
+    position:absolute;top:.8rem;right:.9rem;background:var(--brand-light);border:none;
+    width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--brand-dark);line-height:1;
+  }
+  .modal label{display:block;font-size:.86rem;color:var(--ink-soft);margin:.7rem 0 .3rem;}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+    font-family:inherit;font-size:.9rem;color:var(--ink);background:var(--bg);
+  }
+  .modal textarea{min-height:90px;resize:vertical;}
+  #backTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;z-index:80;
+    width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 8px 22px rgba(42,63,116,.35);
+    opacity:0;pointer-events:none;transition:all .3s;
+  }
+  #backTop.show{opacity:1;pointer-events:auto;}
+  #backTop:hover{background:var(--brand-dark);transform:translateY(-2px);}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;gap:2rem;}
+    .hero-visual{max-width:560px;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .feature-grid{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    body{font-size:15.5px;}
+    .nav-toggle{display:inline-block;}
+    nav.main-nav{
+      position:absolute;top:100%;left:0;right:0;
+      background:var(--white);border-bottom:1px solid var(--line);
+      box-shadow:0 14px 26px rgba(42,63,116,.12);
+      display:none;padding:.6rem 5vw 1rem;
+    }
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;gap:0;}
+    nav.main-nav li{border-bottom:1px solid var(--line);}
+    nav.main-nav li:last-child{border-bottom:none;}
+    nav.main-nav a{display:block;padding:.75rem 0;}
+    .head-actions .btn-ghost{display:none;}
+    .cards{grid-template-columns:1fr;}
+    .author-card{grid-template-columns:1fr;text-align:center;justify-items:center;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    section{padding:2.4rem 0;}
+    .hero{padding:2.2rem 0 2rem;}
+    .timeline{gap:1.3rem;}
+  }
+  @media (max-width:480px){
+    .foot-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr;}
+    .cta-band{padding:2rem 1.2rem;}
+    .hero-meta{gap:1rem 1.4rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="星遥文学 首页">
+      <span class="mark" aria-hidden="true">星</span>星遥文学
+    </a>
+    <nav class="main-nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">故事简介</a></li>
+        <li><a href="#chapters">章节精选</a></li>
+        <li><a href="#characters">人物解析</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">读者问答</a></li>
+        <li><a href="#join">读者入口</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <button class="btn btn-ghost" type="button" data-modal="authorModal">作者信息</button>
+      <button class="btn btn-primary" type="button" data-modal="joinModal">加入书架</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>校园青春 · 连载专栏</span>
+        <h1>清纯校花的被擒日常tx</h1>
+        <p class="lead">《清纯校花的被擒日常tx》是一部围绕校园青春与成长抉择展开的长篇连载，讲述了校园里两位性格迥异的少年少女，在一次次的意外相遇与日常相处中，从误会与防备走向理解与信任的故事。星遥文学为本栏目整理章节精读、人物脉络与读者讨论，帮助你在阅读中看清每一处伏笔的回响。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始阅读精选章节</a>
+          <button class="btn btn-ghost" type="button" data-modal="joinModal">订阅更新提醒</button>
+        </div>
+        <div class="hero-meta">
+          <div><strong>128</strong>已更新章节</div>
+          <div><strong>3.2万</strong>收藏读者</div>
+          <div><strong>每周二 · 五</strong>更新节奏</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=70" alt="清纯校花的被擒日常tx 校园青春故事中的教室与走廊场景" loading="eager" width="900" height="675">
+        <div class="tag-card">校园走廊 · 日常片段 · 成长视角</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Story Overview</span>
+        <h2>故事简介与阅读指南</h2>
+        <p class="sec-desc">《清纯校花的被擒日常tx》以校园生活为底色，把日常里的小冲突、小默契与小误会串成完整的情感脉络。星遥文学将本栏目拆分为简介、人物、章节精读与读者问答四部分，让第一次接触这部作品的读者也能顺畅进入故事。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <h3>青涩日常中的真实张力</h3>
+          <p>故事的起点并不宏大：一场迟到的晨读、一次课间的偶遇。作品借助校园空间里熟悉的细节，把人物之间细微的情绪变化呈现出来。所谓被擒日常，并不是单向的追逐，而是两个人在日常里逐渐放下心防的过程，因此读起来更像一段可以反复回望的青春记忆。</p>
+        </article>
+        <article class="feature">
+          <h3>人物关系的层层递进</h3>
+          <p>从彼此试探、互换立场，到共同面对班级活动与考试压力，关系推进始终有迹可循。作者没有过度依赖戏剧化冲突，而是用一次次生活化对话，让读者慢慢理解角色为何如此选择，这也让清纯校花的被擒日常tx在同类校园故事中显得格外耐读。</p>
+        </article>
+        <article class="feature">
+          <h3>叙事节奏与阅读门槛</h3>
+          <p>整体节奏温和但并非松散，每三到五章会设置一次小的情节转折，适合通勤途中或睡前分批阅读。首次阅读的读者可从下方精选章节进入，也可以先读人物解析，对主要角色形成完整印象后再回到正文。</p>
+        </article>
+        <article class="feature">
+          <h3>读者共鸣与文化温度</h3>
+          <p>作品里的校服、操场、值日表、晚自习，构成了共同记忆的锚点。许多读者反馈，说清纯校花的被擒日常tx让人想起自己的高中时代，那些被反复回味的瞬间，正是这部作品最容易引起共鸣的地方。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Selected Chapters</span>
+        <h2>章节精选与阅读筛选</h2>
+        <p class="sec-desc">以下章节由编辑团队依据情节完整度与读者讨论热度整理。你可以使用搜索框输入章节关键词，或点击标签筛选，实时查看符合条件的章节卡片。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="章节筛选">
+        <input id="searchInput" type="search" placeholder="搜索章节标题或关键词，例如：晨读、操场、误会" aria-label="搜索章节">
+        <button class="tab active" type="button" data-tag="全部">全部</button>
+        <button class="tab" type="button" data-tag="日常">日常</button>
+        <button class="tab" type="button" data-tag="成长">成长</button>
+        <button class="tab" type="button" data-tag="友情">友情</button>
+        <button class="tab" type="button" data-tag="转折">转折</button>
+      </div>
+
+      <div class="cards" id="chapterGrid">
+        <article class="card" data-tags="日常 成长" data-title="晨读迟到的那场相遇">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="清纯校花的被擒日常tx 第一章晨读教室相遇场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="chips"><span class="chip">日常</span><span class="chip">成长</span></div>
+            <h3>第一章 · 晨读迟到的那场相遇</h3>
+            <p>清晨的教室还带着凉意，走廊尽头的脚步声打破了安静。一场原本简单的迟到，成了两人故事的起点。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>86</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常 友情" data-title="值日表上的名字巧合">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="清纯校花的被擒日常tx 值日安排与同学协作日常插画" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="chips"><span class="chip">日常</span><span class="chip">友情</span></div>
+            <h3>第六章 · 值日表上的名字巧合</h3>
+            <p>一张被风吹歪的值日表，让两个原本没交集的人被分到同一组。清扫教室的半小时里，对话比平时一整周都多。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>132</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长 转折" data-title="操场看台上的沉默十分钟">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="清纯校花的被擒日常tx 操场看台沉默对话情节氛围图" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="chips"><span class="chip">成长</span><span class="chip">转折</span></div>
+            <h3>第十四章 · 操场看台上的沉默十分钟</h3>
+            <p>误会积攒到临界点，两个人在看台上坐了很久。没有说话，却把彼此的名字重新在心里念了一遍。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>214</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="友情 日常" data-title="晚自习后的两杯热饮">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="清纯校花的被擒日常tx 晚自习后同学分享热饮画面" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="chips"><span class="chip">友情</span><span class="chip">日常</span></div>
+            <h3>第二十三章 · 晚自习后的两杯热饮</h3>
+            <p>冬天来得很快，晚自习结束后的小卖部只剩两种热饮。她说随意，他却认真挑了更暖的那一种。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>97</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长 转折" data-title="运动会那天的意外替补">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70" alt="清纯校花的被擒日常tx 运动会接力赛临时替补场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="chips"><span class="chip">成长</span><span class="chip">转折</span></div>
+            <h3>第三十八章节选 · 运动会那天的意外替补</h3>
+            <p>接力赛前十分钟，班里少了一名选手。她看着他卷起袖子走向跑道，忽然明白有些默契不需要提前排练。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>263</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常 友情 成长" data-title="毕业照之前的那句谢谢">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=700&q=70" alt="清纯校花的被擒日常tx 毕业季合影与道谢情节" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="chips"><span class="chip">日常</span><span class="chip">友情</span><span class="chip">成长</span></div>
+            <h3>第七十二章 · 毕业照之前的那句谢谢</h3>
+            <p>操场上排好队形，快门按下的前一秒，他侧过身说了句话。她愣住，随即笑了，那大概是整个夏天最好的一张照片。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>341</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的章节，试试其他关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Characters</span>
+        <h2>人物解析与关系脉络</h2>
+        <p class="sec-desc">清纯校花的被擒日常tx之所以动人，在于每个角色都有自己的成长线。以下解析帮助你快速建立人物关系图谱，理解他们在关键节点上的选择。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=70" alt="清纯校花的被擒日常tx 女主角气质形象参考" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>女主 · 看似清冷，实则温和</h3>
+            <p>她在班级里话不多，习惯把事情做好再开口。所谓清纯，并不是单一的性格标签，而是她面对复杂关系时仍愿意真诚相待的底色。</p>
+            <div class="chips"><span class="chip">成长线</span><span class="chip">情感表达</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="清纯校花的被擒日常tx 男主角少年形象参考" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>男主 · 用行动替代解释</h3>
+            <p>他总是先做再说，因此常常被误解。被擒日常里的“擒”并非强势，而是一种固执的在意，只是他还没学会用语言表达。</p>
+            <div class="chips"><span class="chip">行动派</span><span class="chip">反差感</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="清纯校花的被擒日常tx 好友角色与班级氛围参考" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>好友 · 关系的润滑剂</h3>
+            <p>她既是倾听者，也是推动者。在关键转折处，一句看似随口的提醒，往往成为两位主角重新理解彼此的契机。</p>
+            <div class="chips"><span class="chip">友情</span><span class="chip">支线推进</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>3</strong><span>主要角色成长弧线</span></div>
+        <div class="stat"><strong>12</strong><span>关键剧情节点</span></div>
+        <div class="stat"><strong>96%</strong><span>读者好评占比</span></div>
+        <div class="stat"><strong>7</strong><span>章节解读专题</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Timeline</span>
+        <h2>连载动态与栏目资讯</h2>
+        <p class="sec-desc">围绕清纯校花的被擒日常tx的连载进度、栏目活动与读者反馈，编辑团队会持续更新动态，方便读者把握阅读节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2026年12月 · 连载进度</time>
+          <h3>新章上线：冬季选修篇开启</h3>
+          <p>故事进入冬季篇章，班级选修课成为新的叙事场景。两位主角在兴趣选择上的分歧，为后续情节埋下新的观察角度。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年11月 · 读者活动</time>
+          <h3>章节精读会：从值日表到毕业照</h3>
+          <p>栏目组织读者回顾了从值日表巧合到毕业照告别的完整线索，超过千名读者参与章节留言，讨论集中在人物情感表达方式的差异上。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年10月 · 内容整理</time>
+          <h3>人物关系图谱更新至第三版</h3>
+          <p>编辑团队根据近三十章的更新，重新梳理了主要角色之间的信任变化过程，补充了支线人物在关键事件中的作用说明。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年09月 · 阅读数据</time>
+          <h3>累计阅读突破新的节点</h3>
+          <p>清纯校花的被擒日常tx在星遥文学栏目内的累计阅读稳步增长，收藏读者数持续上升，日常向章节的平均完读率高于转折向章节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHOR + JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="author-card" style="margin-bottom:2.2rem;">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="清纯校花的被擒日常tx 栏目作者头像" loading="lazy" width="200" height="200">
+        <div>
+          <h3 style="font-size:1.05rem;">栏目作者 · 林之遥</h3>
+          <p>长期创作校园青春题材，擅长从日常细节切入人物内心。她认为清纯校花的被擒日常tx最值得书写的地方，是那些没有说出口的在意。</p>
+        </div>
+        <button class="btn btn-ghost" type="button" data-modal="authorModal">查看作者</button>
+      </div>
+      <div class="cta-band">
+        <h2>把清纯校花的被擒日常tx加入你的阅读清单</h2>
+        <p>订阅后可获得更新提醒、章节精读笔记与读者话题入口。所有功能均为前端演示，点击即可体验交互反馈。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" data-modal="joinModal">立即加入书架</button>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" data-modal="shareModal">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>读者常见问题</h2>
+        <p class="sec-desc">以下为读者关于清纯校花的被擒日常tx最常提出的问题，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">清纯校花的被擒日常tx适合什么阅读方式？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作品节奏温和，适合分批阅读。建议每次阅读三到五章，并结合人物解析一起看，更容易理解角色在关键节点上的选择动机。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">故事里的校园场景是否有现实原型？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>场景取材于常见的校园空间，如教室走廊、操场看台、小卖部与晚自习教室。这些细节共同构成作品的日常质感，也让读者更容易产生代入感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">更新时间和阅读提醒如何获取？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>连载按每周二、周五的节奏推进。你可以在本页点击“加入书架”，系统会给出提示反馈；在移动端，建议将页面添加到浏览器书签，方便随时回访。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么章节卡片可以点赞和收藏？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞与收藏是帮助读者标记偏好章节的轻量交互。收藏状态会在本页保留，点击一次即可切换，方便你在后续阅读中快速找到感兴趣的段落。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与读者讨论或提供建议？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页脚提供了反馈与举报入口，点击后可在弹窗中填写内容。编辑团队会定期整理读者意见，用于后续人物解析与阅读指南的优化更新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>星遥文学</h3>
+        <p style="margin-bottom:.8rem;">专注校园青春题材的阅读与解读栏目，用日常细节讲好成长故事。清纯校花的被擒日常tx为本栏目重点连载之一。</p>
+        <p class="foot-bottom" style="border:none;padding:0;color:#7e8aa3;">内容仅用于阅读展示与栏目介绍。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">故事简介</a></li>
+          <li><a href="#chapters">章节精选</a></li>
+          <li><a href="#characters">人物解析</a></li>
+          <li><a href="#news">连载动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入书架</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者互动</h3>
+        <div class="foot-links" style="flex-direction:column;gap:.5rem;">
+          <button type="button" data-modal="feedbackModal">意见反馈</button>
+          <button type="button" data-modal="reportModal">内容举报</button>
+          <button type="button" data-modal="authorModal">作者信息</button>
+          <button type="button" data-modal="shareModal">分享页面</button>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星遥文学 · 清纯校花的被擒日常tx 阅读专栏</span>
+      <span>校园青春 · 阅读指南 · 读者讨论</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星遥文学",
+  "url": "https://example.com/qingchun-xiaohua-de-qin-richang",
+  "description": "星遥文学校园青春故事专栏，围绕《清纯校花的被擒日常tx》提供章节精选、人物解析与读者讨论。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星遥文学",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=200&q=70"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/qingchun-xiaohua-de-qin-richang?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "mainEntity": {
+    "@type": "CreativeWork",
+    "name": "清纯校花的被擒日常tx",
+    "genre": "校园青春故事",
+    "author": {
+      "@type": "Person",
+      "name": "林之遥"
+    }
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- filter: search + tabs ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#chapterGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent;
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var textOk = q === '' || title.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabs.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- likes & saves ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var active = btn.classList.toggle('active');
+      span.textContent = active ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.innerHTML = (active ? '♥ ' : '♡ ') + '<span>' + (active ? n + 1 : Math.max(0, n - 1)) + '</span>';
+      if(active){ btn.classList.add('active'); showToast('已点赞，感谢你的支持'); }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      showToast(active ? '已加入书架收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- faq accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- copy link ---------- */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* ---------- modal ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalContent = document.getElementById('modalContent');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  var modals = {
+    joinModal: function(){
+      return '<h3 id="modalTitle">加入书架</h3>' +
+        '<p>留下你的阅读偏好，我们会记录清纯校花的被擒日常tx的更新提醒设置。</p>' +
+        '<label for="m-email">邮箱（仅作提醒演示）</label>' +
+        '<input id="m-email" type="email" placeholder="you@example.com">' +
+        '<label for="m-note">想读的章节类型</label>' +
+        '<input id="m-note" type="text" placeholder="例如：日常、成长、友情">' +
+        '<div style="display:flex;gap:.7rem;margin-top:1.1rem;flex-wrap:wrap;">' +
+        '<button class="btn btn-primary" type="button" data-action="join-submit">确认加入</button>' +
+        '<button class="btn btn-ghost" type="button" data-action="close">稍后再说</button>' +
+        '</div>';
+    },
+    authorModal: function(){
+      return '<h3 id="modalTitle">作者信息</h3>' +
+        '<p><strong>林之遥</strong> · 校园青春题材作者，星遥文学特约专栏作者。</p>' +
+        '<p>创作偏好从日常细节切入，擅长用对话与场景推进人物关系。代表作围绕校园成长与青春选择展开，清纯校花的被擒日常tx是其连载中的重点作品。</p>' +
+        '<p>编辑印象：写作节奏稳，善用留白，在情感表达上克制自然。</p>' +
+        '<div style="display:flex;gap:.7rem;margin-top:1rem;flex-wrap:wrap;">' +
+        '<button class="btn btn-primary" type="button" data-action="close">知道了</button>' +
+        '<button class="btn btn-ghost" type="button" data-action="share">分享给朋友</button>' +
+        '</div>';
+    },
+    shareModal: function(){
+      return '<h3 id="modalTitle">分享本页</h3>' +
+        '<p>把清纯校花的被擒日常tx阅读专栏分享给同样喜欢校园故事的朋友。</p>' +
+        '<label for="m-share">页面链接</label>' +
+        '<input id="m-share" type="text" readonly value="' + (window.location.href || 'https://example.com/qingchun-xiaohua-de-qin-richang').replace(/"/g,'&quot;') + '">' +
+        '<div style="display:flex;gap:.7rem;margin-top:1.1rem;flex-wrap:wrap;">' +
+        '<button class="btn btn-primary" type="button" data-action="share-copy">复制链接</button>' +
+        '<button class="btn btn-ghost" type="button" data-action="close">关闭</button>' +
+        '</div>';
+    },
+    feedbackModal: function(){
+      return '<h3 id="modalTitle">意见反馈</h3>' +
+        '<p>你的建议会帮助栏目把清纯校花的被擒日常tx的阅读指南做得更好。</p>' +
+        '<label for="m-fb">反馈内容</label>' +
+        '<textarea id="m-fb" placeholder="请描述你遇到的问题或建议……"></textarea>' +
+        '<div style="display:flex;gap:.7rem;margin-top:1.1rem;flex-wrap:wrap;">' +
+        '<button class="btn btn-primary" type="button" data-action="feedback-submit">提交反馈</button>' +
+        '<button class="btn btn-ghost" type="button" data-action="close">取消</button>' +
+        '</div>';
+    },
+    reportModal: function(){
+      return '<h3 id="modalTitle">内容举报</h3>' +
+        '<p>如发现页面内容存在问题，可在此提交举报，我们会尽快核实处理。</p>' +
+        '<label for="m-rp">举报说明</label>' +
+        '<textarea id="m-rp" placeholder="请填写具体问题描述……"></textarea>' +
+        '<div style="display:flex;gap:.7rem;margin-top:1.1rem;flex-wrap:wrap;">' +
+        '<button class="btn btn-primary" type="button" data-action="report-submit">提交举报</button>' +
+        '<button class="btn btn-ghost" type="button" data-action="close">取消</button>' +
+        '</div>';
+    }
+  };
+
+  function openModal(name){
+    if(!modals[name]) return;
+    lastFocus = document.activeElement;
+    modalContent.innerHTML = modals[name]();
+    mask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var firstInput = modalContent.querySelector('input,textarea,button');
+    if(firstInput){ firstInput.focus(); }
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus){ lastFocus.focus(); }
+  }
+
+  document.addEventListener('click', function(e){
+    var trigger = e.target.closest('[data-modal]');
+    if(trigger){
+      openModal(trigger.getAttribute('data-modal'));
+      return;
+    }
+    var actionBtn = e.target.closest('[data-action]');
+    if(actionBtn){
+      var act = actionBtn.getAttribute('data-action');
+      if(act === 'close'){ closeModal(); }
+      else if(act === 'join-submit'){
+        var email = document.getElementById('m-email');
+        if(email && email.value.trim() === ''){
+          showToast('请填写邮箱后再确认加入');
+          email.focus();
+          return;
+        }
+        closeModal();
+        showToast('已加入书架，更新提醒已记录');
+      }
+      else if(act === 'share-copy'){
+        var input = document.getElementById('m-share');
+        if(input){
+          input.select();
+          try{ document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+          catch(err){ showToast('请手动复制链接'); }
+        }
+      }
+      else if(act === 'share'){
+        closeModal();
+        setTimeout(function(){ openModal('shareModal'); }, 120);
+      }
+      else if(act === 'feedback-submit'){
+        var fb = document.getElementById('m-fb');
+        if(fb && fb.value.trim().length < 3){
+          showToast('反馈内容太短了，请再补充一些');
+          fb.focus();
+          return;
+        }
+        closeModal();
+        showToast('反馈已提交，感谢你的建议');
+      }
+      else if(act === 'report-submit'){
+        var rp = document.getElementById('m-rp');
+        if(rp && rp.value.trim().length < 3){
+          showToast('请填写举报说明后再提交');
+          rp.focus();
+          return;
+        }
+        closeModal();
+        showToast('举报已受理，我们会尽快核实');
+      }
+    }
+  });
+
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ closeModal(); }
+  });
+
+  /* ---------- back to top ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
